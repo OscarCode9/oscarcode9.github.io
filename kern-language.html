@@ -413,7 +413,7 @@
         <span class="post-tag idea">Idea</span>
         <br><br>
         <i class="far fa-calendar"></i>
-        <span class="lang-es">Publicado: 3 de marzo de 2026 · Actualizado: 1 de agosto de 2026</span><span class="lang-en">Published: March 3, 2026 · Updated: August 1, 2026</span>
+        <span class="lang-es">Publicado: 3 de marzo de 2026 · Actualizado: 11 de diciembre de 2026</span><span class="lang-en">Published: March 3, 2026 · Updated: December 11, 2026</span>
         &nbsp;|&nbsp;
         <i class="far fa-user"></i> Oscar Martinez
         &nbsp;|&nbsp;
@@ -425,6 +425,42 @@
 
   <main class="post-content">
     <div class="container">
+
+      <section id="resultados-2026-12-11" aria-labelledby="packed-results">
+        <h2 id="packed-results">
+          <span class="lang-es">11 de diciembre · Kern usa un 54,84 % menos de tokens que Python con cl100k_base</span>
+          <span class="lang-en">December 11 · Kern uses 54.84% fewer tokens than Python with cl100k_base</span>
+        </h2>
+        <p>
+          <span class="lang-es">Comparamos 18.384 programas de CodeSearchNet que todas las versiones de Kern pudieron reconstruir con el mismo árbol sintáctico normalizado de Python. Contamos el Python original con sus comentarios y docstrings. En Kern contamos todo el texto empaquetado, incluidas las cabeceras y referencias.</span>
+          <span class="lang-en">We compared 18,384 CodeSearchNet programs that every Kern revision reconstructed with the same normalized Python syntax tree. The Python counts include the original comments and docstrings. The packed Kern counts include every header and reference.</span>
+        </p>
+        <div style="overflow-x: auto">
+          <table class="diff-table">
+            <thead><tr>
+              <th scope="col">Tokenizer</th><th scope="col">Python</th>
+              <th scope="col">Kern (<code>packed=True</code>)</th>
+              <th scope="col"><span class="lang-es">Ahorro</span><span class="lang-en">Reduction</span></th>
+            </tr></thead>
+            <tbody>
+              <tr><th scope="row"><code>cl100k_base</code></th><td>3&#8239;482&#8239;433</td><td>1&#8239;572&#8239;542</td><td><span class="lang-es">54,84 %</span><span class="lang-en">54.84%</span></td></tr>
+              <tr><th scope="row"><code>o200k_base</code></th><td>3&#8239;495&#8239;977</td><td>1&#8239;598&#8239;276</td><td><span class="lang-es">54,28 %</span><span class="lang-en">54.28%</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <span class="lang-es">El primer prototipo de diciembre ya abreviaba nombres y rutas repetidos. El modo integrado también puede copiar fragmentos completos que aparecieron antes en el programa. Frente a la tabla de símbolos del 10 de diciembre, esto ahorró otros 48.056 tokens con <code>cl100k_base</code> y 50.233 con <code>o200k_base</code> en esos mismos programas.</span>
+          <span class="lang-en">The first December prototype abbreviated repeated names and paths. The integrated mode can also copy a whole fragment from earlier in the program. Compared with the December 10 symbol table, it saved another 48,056 tokens with <code>cl100k_base</code> and 50,233 with <code>o200k_base</code> on those same programs.</span>
+        </p>
+        <p>
+          <span class="lang-es">Activa la compresión con <code>transpile(source, packed=True)</code> o con <code>--packed</code> en la CLI. <code>compile_kern()</code> reconoce el formato automáticamente. En los 20.000 programas que probamos, la descompresión recuperó el texto Kern original carácter por carácter. La medición evalúa el tamaño del código. La calidad de generación de los modelos queda por medir.</span>
+          <span class="lang-en">Enable packing with <code>transpile(source, packed=True)</code> or the <code>--packed</code> CLI flag. <code>compile_kern()</code> detects the format automatically. Unpacking restored the original Kern text character for character on all 20,000 programs tested. This benchmark measures code size. Model generation quality remains an open question.</span>
+        </p>
+        <p>
+          <a href="https://github.com/OscarCode9/kern/blob/de94a9bcafb740af2807c0f2d7df4d0ca7a72ac0/README.md#original-python-as-the-reference"><span class="lang-es">Tabla histórica y metodología</span><span class="lang-en">Historical comparison and methodology</span></a>
+          · <a href="https://github.com/OscarCode9/kern/blob/de94a9bcafb740af2807c0f2d7df4d0ca7a72ac0/benchmark_results/kern-token-savings-history.json"><span class="lang-es">Datos del benchmark</span><span class="lang-en">Benchmark data</span></a>
+        </p>
+      </section>
 
       <h2>
         <span class="lang-es">El problema que nadie nombra</span>
@@ -1041,8 +1077,8 @@ cls Node{fn __init__(self,a){self.val=a}}</code></pre>
 
       <div class="post-footer">
         <p>
-          <span class="lang-es">Escrito por <strong>Oscar Martinez</strong> — Actualizado el 1 de agosto de 2026</span>
-          <span class="lang-en">Written by <strong>Oscar Martinez</strong> — Updated on August 1, 2026</span>
+          <span class="lang-es">Escrito por <strong>Oscar Martinez</strong> — Actualizado el 11 de diciembre de 2026</span>
+          <span class="lang-en">Written by <strong>Oscar Martinez</strong> — Updated on December 11, 2026</span>
         </p>
         <p style="margin-top: 10px; color: rgba(255,255,255,0.4);">
           <a href="index.html"><span class="lang-es">← Volver al inicio</span><span class="lang-en">← Back to home</span></a>
